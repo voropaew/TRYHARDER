@@ -16,7 +16,7 @@ TRY HARDER - браузерная аркадная игра, написанна�
 > В игре очень много вспышек и мерцающих элементов!
 
 ### Я просто хочу поиграть!
-Поиграть можно [здесь](https://zabojeb.github.io/TRYHARDER/).
+Поиграть можно [здесь](https://voropaew.github.io/TRYHARDER/).
 
 ## Управление
 Управление простое и интуитивно понятное:
@@ -51,8 +51,8 @@ TRY HARDER - браузерная аркадная игра, написанна�
 Прошу, не стесняйтесь отправлять issue с просьбами, рекомендациями и найденными ошибками!
 
 ## Соавторы
-<a href="https://github.com/zabojeb/tryharder/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=zabojeb/tryharder" />
+<a href="https://github.com/voropaew/tryharder/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=voropaew/tryharder" />
 </a>
 
 ---

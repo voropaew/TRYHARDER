@@ -18,7 +18,7 @@ But be careful, the walls can be treacherous!
 ### I just want to play!
 Game is available on **itch.io**: **[TRY HARDER](https://zabojeb.itch.io/tryharder)**
 
-Also, you can play the game on [GitHub Pages](https://zabojeb.github.io/TRYHARDER/)
+Also, you can play the game on [GitHub Pages](https://voropaew.github.io/TRYHARDER/)
 
 ## Controls
 The controls are simple and intuitive:
@@ -54,8 +54,8 @@ Please feel free to send issues with requests, recommendations and bugs!
 
 ## Contributors
 
-<a href="https://github.com/zabojeb/tryharder/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=zabojeb/tryharder" />
+<a href="https://github.com/voropaew/tryharder/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=voropaew/tryharder" />
 </a>
 
 ---
